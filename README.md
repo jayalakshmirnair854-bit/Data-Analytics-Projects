@@ -1,6 +1,6 @@
 # Hi, I'm Jayalakshmi! 👋
 
-### Aspiring Data Analyst
+### Data Analyst
 
 Welcome to my GitHub portfolio!
 
